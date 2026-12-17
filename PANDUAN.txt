@@ -1,7 +1,7 @@
 TARKIB ARAB GUNDUL — Panduan
 ============================
 
-APK versi 1.5 (tampilan baru + kuota): langsung bisa analisis TANPA API key,
+APK versi 1.6 (batas teks 6000 karakter): langsung bisa analisis TANPA API key,
 tanpa Google AI Studio.
 
 CARA PASANG
@@ -35,6 +35,10 @@ CARA PAKAI
 
 CATATAN
 - Analisis teks baru butuh internet.
+- Sekali analisis maksimal 6000 karakter (kira-kira
+  2-3 paragraf); teks lebih panjang potong jadi beberapa
+  bagian. Batas ini menjaga hasil tetap lengkap dan
+  kuota gratis tidak cepat habis.
 - Batas gratis: 250 analisis per pengguna per hari
   (satu foto terhitung 2: membaca gambar + analisis),
   500 per hari untuk semua pengguna. Kalau kuota hari itu

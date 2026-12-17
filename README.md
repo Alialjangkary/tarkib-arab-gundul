@@ -14,6 +14,7 @@ Ambil file `tarkib-arab-gundul.apk` dari halaman **Releases**, lalu pasang di An
 2. Tekan **Proses Tarkib**.
 3. Hasilnya: teks berharakat, arti Sunda, logatan, tarkib, dan shorof. Tab Semua/Harakat/Tarkib/Shorof menyaring tampilan, A-/A+ mengatur ukuran huruf.
 4. Kuota gratis tampil di aplikasi: 250 analisis per pengguna per hari (1 foto = 2 kuota).
+5. Sekali analisis maksimal 6000 karakter (kira-kira 2-3 paragraf); teks lebih panjang potong jadi beberapa bagian.
 
 Analisis teks/foto baru butuh internet; contoh siap baca bisa dibuka offline.
 
